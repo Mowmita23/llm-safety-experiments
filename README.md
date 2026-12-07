@@ -1,31 +1,24 @@
-# llm-safety-experiments
-# [Paper Title]
+# When Does Knowledge Distillation Help Compact Prompt-Level Safety Classifiers?
 
-This repository contains the official code, configurations, and results for the paper:
+Official code, configurations, and results for the paper:
 
-> **[Paper Title]**
+> **When Does Knowledge Distillation Help Compact Prompt-Level Safety Classifiers?**
 
 ## Overview
-This project investigates [briefly describe your research, e.g., safety alignment against harmful requests].
+This repository contains the implementation and experimental artifacts for studying when and why knowledge distillation improves compact (small) models on prompt-level safety classification. We compare teacher–student distillation setups against baselines across model sizes, data conditions, and distillation objectives.
 
 ## Repository Structure
-- `code/`: Source code for training and evaluation.
-- `configs/`: Configuration files used for experiments.
-- `results/`: Final metrics, logs, and evaluation outputs.
+- `code/`: Training, distillation, and evaluation scripts.
+- `configs/`: YAML/JSON configuration files for all experiments (teacher/student pairs, temperatures, loss weights, seeds).
+- `results/`: Final metrics, logs, and evaluation outputs reported in the paper.
+- `scripts/`: Helper scripts to reproduce tables and figures.
 
 ## Datasets
-We use publicly available datasets as described in the paper:
-- [Dataset 1 Name and Link]
-- [Dataset 2 Name and Link]
+All datasets are publicly available:
+- [Dataset 1 name + link] — used for training / distillation.
+- [Dataset 2 name + link] — used for evaluation.
 
 ## Usage
-To reproduce our results:
-1. Install dependencies: `pip install -r requirements.txt`
-2. Run the training: `python code/train.py --config configs/default.yaml`
-3. Run evaluation: `python code/evaluate.py`
-
-## Ethics
-The datasets used contain harmful requests and were used strictly for safety research and alignment training, as detailed in the paper's Ethics Statement.
-
-## Contact
-For questions, please contact [Your Email or leave blank for anonymity].
+1. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
